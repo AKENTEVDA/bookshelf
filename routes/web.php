@@ -12,7 +12,9 @@ use Illuminate\Support\Facades\Route;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
-Route::group(['namespace' => 'App\Http\Controllers'], function() {
-    Route::get('/', 'StartController@index');
-});
 
+Route::group(['namespace' => 'App\Http\Controllers'], function () {
+    Route::get('/', 'StartController@index');
+    Route::get('books', 'StartController@books');
+    Route::get('categories', 'StartController@categories');
+});
